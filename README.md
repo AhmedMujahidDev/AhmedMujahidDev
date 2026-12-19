@@ -5,7 +5,7 @@
 
 I'm a Software Engineer from Pakistan who enjoys transforming ideas into modern, responsive, and scalable web applications.
 
-💻 Focused on Frontend Development with React & Next.js </br>
+💻 Focused on FullStack Development</br>
 🔧 Currently expanding my skills in Backend Development & APIs </br>
 🚀 Interested in building scalable, production-ready web applications </br>
 🤖 Exploring AI integration and automation in modern web applications </br>
@@ -15,7 +15,7 @@ I'm a Software Engineer from Pakistan who enjoys transforming ideas into modern,
 
 ## 🛠️ Tech Stack
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,bootstrap,tailwindcss,nodejs,express,mongodb,mysql,git,github,bitbucket,figma,vscode" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,bootstrap,tailwindcss,nodejs,express,mongodb,mysql,postgresql,git,github,bitbucket,figma,vscode" />
 </p>
 
 ## 📊 GitHub Activity
